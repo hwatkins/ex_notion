@@ -1,0 +1,12 @@
+/_build/
+/cover/
+/deps/
+/doc/
+/tmp/
+erl_crash.dump
+*.ez
+*.plt
+*.plt.hash
+ex_notion-*.tar
+GOALS.md
+PROJECT_PLAN.md
